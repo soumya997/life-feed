@@ -1,4 +1,68 @@
 {
-  "updated": "2026-12-01T06:13:44+05:30",
-  "items": []
+  "updated": "2026-12-02T06:14:10+05:30",
+  "items": [
+    {
+      "category": "Football",
+      "title": "Premier League: Chelsea vs Crystal Palace",
+      "start_time": "2026-12-03T01:00:00+05:30",
+      "details": "Wed 2 Dec 2026, 19:30 GMT (kick-off in IST falls on 3 Dec). Stamford Bridge. Sky Sports Cricket (UK). Kick-off time corroborated by multiple sources.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Hull vs Nottingham Forest",
+      "start_time": "2026-12-03T01:00:00+05:30",
+      "details": "Wed 2 Dec 2026, 19:30 GMT (kick-off in IST falls on 3 Dec). Broadcaster and venue not verified.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Liverpool vs Sunderland",
+      "start_time": "2026-12-03T01:00:00+05:30",
+      "details": "Wed 2 Dec 2026, 19:30 GMT (kick-off in IST falls on 3 Dec). Anfield. Sky Sports Main Event (UK). Kick-off time corroborated by multiple sources.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Manchester City vs Leeds",
+      "start_time": "2026-12-03T01:00:00+05:30",
+      "details": "Wed 2 Dec 2026, 19:30 GMT (kick-off in IST falls on 3 Dec). Broadcaster and venue not verified.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Bournemouth vs Brighton",
+      "start_time": "2026-12-03T01:45:00+05:30",
+      "details": "Wed 2 Dec 2026, 20:15 GMT (kick-off in IST falls on 3 Dec). Broadcaster and venue not verified.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Aston Villa vs Everton",
+      "start_time": "2026-12-03T01:45:00+05:30",
+      "details": "Wed 2 Dec 2026, 20:15 GMT (kick-off in IST falls on 3 Dec). Broadcaster and venue not verified.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Brentford vs Arsenal",
+      "start_time": "2026-12-03T01:45:00+05:30",
+      "details": "Wed 2 Dec 2026, 20:15 GMT (kick-off in IST falls on 3 Dec). Broadcaster and venue not verified.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Newcastle vs Manchester United",
+      "start_time": "2026-12-03T01:45:00+05:30",
+      "details": "Wed 2 Dec 2026, 20:15 GMT (kick-off in IST falls on 3 Dec). St James' Park. Sky Sports Premier League (UK). Kick-off time corroborated by multiple sources.",
+      "source_url": "https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/"
+    },
+    {
+      "category": "UFC",
+      "title": "UFC Fight Night: Adesanya vs Magomedov",
+      "start_time": "2026-12-05T23:30:00+05:30",
+      "details": "Sat 5 Dec 2026, The Venue, Riyadh, Saudi Arabia. Main event: Israel Adesanya vs Shara Magomedov. Start time is 1:00 PM ET per ufc.com listing (Paramount+ prelims at 1 PM ET per Yahoo Sports); reports disagree on the main card start (4:00 PM ET per Yahoo Sports). One report says a bout (Mario Pinto vs Serghei Spivac) was removed. Verify card and times on ufc.com.",
+      "source_url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+    }
+  ]
 }

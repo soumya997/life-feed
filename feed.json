@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-04T06:13:31+05:30",
-  "items": []
+  "updated": "2026-12-05T06:13:26+05:30",
+  "items": [
+    {
+      "category": "Football",
+      "title": "Chelsea vs Liverpool (Premier League, Matchday 14)",
+      "start_time": "2026-12-05T18:00:00+05:30",
+      "details": "Stamford Bridge. Kick-off 12:30 GMT (18:00 IST). UK broadcaster: TNT Sports 1.",
+      "source_url": "https://www.chelseafc.com/en/match/chelsea-vs-liverpool-english-premier-league-2026-12-05"
+    },
+    {
+      "category": "Football",
+      "title": "Nottingham Forest vs Brighton (Premier League)",
+      "start_time": "2026-12-05T23:00:00+05:30",
+      "details": "Kick-off 17:30 UK time (23:00 IST). UK broadcaster: Sky Sports.",
+      "source_url": "https://www.sportsmediawatch.com/tv-schedules/club-soccer/premier-league-tv-schedule/"
+    }
+  ]
 }

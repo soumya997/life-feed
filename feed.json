@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-05T06:13:26+05:30",
+  "updated": "2026-12-06T06:12:00+05:30",
   "items": [
     {
       "category": "Football",
-      "title": "Chelsea vs Liverpool (Premier League, Matchday 14)",
-      "start_time": "2026-12-05T18:00:00+05:30",
-      "details": "Stamford Bridge. Kick-off 12:30 GMT (18:00 IST). UK broadcaster: TNT Sports 1.",
-      "source_url": "https://www.chelseafc.com/en/match/chelsea-vs-liverpool-english-premier-league-2026-12-05"
+      "title": "Everton vs Fulham (Premier League)",
+      "start_time": "2026-12-06T19:30:00+05:30",
+      "details": "Kick-off 14:00 GMT (19:30 IST), Sunday 6 Dec 2026. UK broadcaster: Sky Sports. Times taken from secondary listings (Football Ground Guide, 101 Great Goals) and the Premier League fixture amendment notice; official fixture page could not be reached to double-check.",
+      "source_url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
     },
     {
-      "category": "Football",
-      "title": "Nottingham Forest vs Brighton (Premier League)",
-      "start_time": "2026-12-05T23:00:00+05:30",
-      "details": "Kick-off 17:30 UK time (23:00 IST). UK broadcaster: Sky Sports.",
-      "source_url": "https://www.sportsmediawatch.com/tv-schedules/club-soccer/premier-league-tv-schedule/"
+      "category": "UFC",
+      "title": "UFC 335: Oliveira vs. Lopes (T-Mobile Arena, Las Vegas)",
+      "start_time": "2026-12-13T07:30:00+05:30",
+      "details": "Main card reported at 9:00 PM ET on Sat 12 Dec 2026 (= 07:30 IST, Sun 13 Dec). Main event listed as Charles Oliveira vs. Diego Lopes by most sources. Conflicting reports: some list the main card at 7:00 PM ET, and one lists Sergei Pavlovich vs. Alex Pereira as the main event. Broadcast: Paramount+ (CBS shows part of it). Start time not confirmed on ufc.com, which could not be reached; verify before relying on it.",
+      "source_url": "https://www.ufc.com/event/ufc-335"
     }
   ]
 }

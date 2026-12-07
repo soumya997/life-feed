@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-06T06:12:00+05:30",
+  "updated": "2026-12-07T09:00:00+05:30",
   "items": [
-    {
-      "category": "Football",
-      "title": "Everton vs Fulham (Premier League)",
-      "start_time": "2026-12-06T19:30:00+05:30",
-      "details": "Kick-off 14:00 GMT (19:30 IST), Sunday 6 Dec 2026. UK broadcaster: Sky Sports. Times taken from secondary listings (Football Ground Guide, 101 Great Goals) and the Premier League fixture amendment notice; official fixture page could not be reached to double-check.",
-      "source_url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
-    },
     {
       "category": "UFC",
       "title": "UFC 335: Oliveira vs. Lopes (T-Mobile Arena, Las Vegas)",
       "start_time": "2026-12-13T07:30:00+05:30",
-      "details": "Main card reported at 9:00 PM ET on Sat 12 Dec 2026 (= 07:30 IST, Sun 13 Dec). Main event listed as Charles Oliveira vs. Diego Lopes by most sources. Conflicting reports: some list the main card at 7:00 PM ET, and one lists Sergei Pavlovich vs. Alex Pereira as the main event. Broadcast: Paramount+ (CBS shows part of it). Start time not confirmed on ufc.com, which could not be reached; verify before relying on it.",
+      "details": "Main card at 9:00 PM ET, Sat 12 Dec 2026 (= 7:30 AM IST, Sun 13 Dec). Main event Charles Oliveira vs. Diego Lopes per multiple sources. The UFC.com event page lists the 9:00 PM ET main card time in search snippets; the page itself could not be fetched directly. Broadcast: Paramount+ (CBS simulcast 8-10 PM ET). Some listings show a 5:00 PM ET start, which appears to be the early prelims.",
       "source_url": "https://www.ufc.com/event/ufc-335"
     }
   ]

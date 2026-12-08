@@ -1,19 +1,40 @@
 {
-  "updated": "2026-12-06T06:12:00+05:30",
+  "updated": "2026-12-08T06:13:00+05:30",
   "items": [
     {
       "category": "Football",
-      "title": "Everton vs Fulham (Premier League)",
-      "start_time": "2026-12-06T19:30:00+05:30",
-      "details": "Kick-off 14:00 GMT (19:30 IST), Sunday 6 Dec 2026. UK broadcaster: Sky Sports. Times taken from secondary listings (Football Ground Guide, 101 Great Goals) and the Premier League fixture amendment notice; official fixture page could not be reached to double-check.",
-      "source_url": "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+      "title": "Viking vs Feyenoord (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-08T23:15:00+05:30",
+      "details": "Kick-off 18:45 CET = 17:45 GMT = 23:15 IST, Tue 8 Dec 2026. Time stated in UEFA's Matchday 6 preview; the 12:45 ET listing on ESPN/Livescore-type schedules matches it. Fixture pairing from UEFA and Football Web Pages listings. Broadcast not verified.",
+      "source_url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+    },
+    {
+      "category": "Football",
+      "title": "Villarreal vs Sabah (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-08T23:15:00+05:30",
+      "details": "Kick-off 18:45 CET = 17:45 GMT = 23:15 IST, Tue 8 Dec 2026. Time stated in UEFA's Matchday 6 preview. Fixture pairing from UEFA and Football Web Pages listings. Broadcast not verified.",
+      "source_url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+    },
+    {
+      "category": "Football",
+      "title": "Aston Villa vs Paris Saint-Germain (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-09T01:30:00+05:30",
+      "details": "Kick-off 20:00 GMT = 21:00 CET = 01:30 IST on 9 Dec (the match is on Tue 8 Dec local time). Confirmed as 8pm UK by Sky Sports and 3pm ET by ESPN. Broadcast reported as TNT Sports in the UK.",
+      "source_url": "https://www.espn.in/soccer/fixtures/_/league/uefa.champions"
+    },
+    {
+      "category": "Football",
+      "title": "Barcelona vs Manchester City (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-09T01:30:00+05:30",
+      "details": "Kick-off 20:00 GMT = 21:00 CET = 01:30 IST on 9 Dec (the match is on Tue 8 Dec local time). Confirmed as 8pm UK by Sky Sports and 3pm ET by ESPN.",
+      "source_url": "https://www.espn.in/soccer/fixtures/_/league/uefa.champions"
     },
     {
       "category": "UFC",
       "title": "UFC 335: Oliveira vs. Lopes (T-Mobile Arena, Las Vegas)",
       "start_time": "2026-12-13T07:30:00+05:30",
-      "details": "Main card reported at 9:00 PM ET on Sat 12 Dec 2026 (= 07:30 IST, Sun 13 Dec). Main event listed as Charles Oliveira vs. Diego Lopes by most sources. Conflicting reports: some list the main card at 7:00 PM ET, and one lists Sergei Pavlovich vs. Alex Pereira as the main event. Broadcast: Paramount+ (CBS shows part of it). Start time not confirmed on ufc.com, which could not be reached; verify before relying on it.",
-      "source_url": "https://www.ufc.com/event/ufc-335"
+      "details": "Main card 9:00 PM ET, Sat 12 Dec 2026 = 07:30 IST, Sun 13 Dec. Prelims 7:00 PM ET (early prelims 5:00 PM ET). Main event Charles Oliveira vs Diego Lopes (BMF title); co-main Alex Pereira vs Sergei Pavlovich. Streaming on Paramount+. Start time confirmed by several secondary sources (Yahoo Sports, MMA News, Paramount+); ufc.com could not be reached to confirm directly.",
+      "source_url": "https://www.mmanews.com/article/ufc-335-start-time-full-card-oliveira-lopes"
     }
   ]
 }

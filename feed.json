@@ -1,39 +1,74 @@
 {
-  "updated": "2026-12-08T06:13:00+05:30",
+  "updated": "2026-12-09T06:13:24+05:30",
   "items": [
     {
       "category": "Football",
-      "title": "Viking vs Feyenoord (UEFA Champions League, Matchday 6)",
-      "start_time": "2026-12-08T23:15:00+05:30",
-      "details": "Kick-off 18:45 CET = 17:45 GMT = 23:15 IST, Tue 8 Dec 2026. Time stated in UEFA's Matchday 6 preview; the 12:45 ET listing on ESPN/Livescore-type schedules matches it. Fixture pairing from UEFA and Football Web Pages listings. Broadcast not verified.",
-      "source_url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+      "title": "Real Betis vs Como (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-09T23:15:00+05:30",
+      "details": "Kick-off 18:45 CET = 17:45 GMT = 23:15 IST, Wed 9 Dec 2026. Early Matchday 6 slot. Fixture and time from search summaries citing NBC Sports, Soccerguidely and PSG (all agree). Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
     },
     {
       "category": "Football",
-      "title": "Villarreal vs Sabah (UEFA Champions League, Matchday 6)",
-      "start_time": "2026-12-08T23:15:00+05:30",
-      "details": "Kick-off 18:45 CET = 17:45 GMT = 23:15 IST, Tue 8 Dec 2026. Time stated in UEFA's Matchday 6 preview. Fixture pairing from UEFA and Football Web Pages listings. Broadcast not verified.",
-      "source_url": "https://www.uefa.com/uefachampionsleague/news/02ac-2239f7c406c6-21d2b427ccbd-1000--champions-league-matchday-6-key-stats-and-what-to-look-o/"
+      "title": "Slovan Bratislava vs Shakhtar Donetsk (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-09T23:15:00+05:30",
+      "details": "Kick-off 18:45 CET = 17:45 GMT = 23:15 IST, Wed 9 Dec 2026. Early Matchday 6 slot. Fixture and time from search summaries citing NBC Sports, Soccerguidely and PSG (all agree). Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
     },
     {
       "category": "Football",
-      "title": "Aston Villa vs Paris Saint-Germain (UEFA Champions League, Matchday 6)",
-      "start_time": "2026-12-09T01:30:00+05:30",
-      "details": "Kick-off 20:00 GMT = 21:00 CET = 01:30 IST on 9 Dec (the match is on Tue 8 Dec local time). Confirmed as 8pm UK by Sky Sports and 3pm ET by ESPN. Broadcast reported as TNT Sports in the UK.",
-      "source_url": "https://www.espn.in/soccer/fixtures/_/league/uefa.champions"
+      "title": "Arsenal vs Real Madrid (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot, 8pm UK per Football Web Pages and search summaries. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
     },
     {
       "category": "Football",
-      "title": "Barcelona vs Manchester City (UEFA Champions League, Matchday 6)",
-      "start_time": "2026-12-09T01:30:00+05:30",
-      "details": "Kick-off 20:00 GMT = 21:00 CET = 01:30 IST on 9 Dec (the match is on Tue 8 Dec local time). Confirmed as 8pm UK by Sky Sports and 3pm ET by ESPN.",
-      "source_url": "https://www.espn.in/soccer/fixtures/_/league/uefa.champions"
+      "title": "Liverpool vs FC Porto (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot. Time from search summaries citing NBC Sports, Soccerguidely and PSG. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
+    },
+    {
+      "category": "Football",
+      "title": "Borussia Dortmund vs Inter Milan (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot. One Paramount+ listing puts this on Tuesday instead; Football Web Pages and the Wednesday slate summary put it on Wednesday, so the Wednesday date is used. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
+    },
+    {
+      "category": "Football",
+      "title": "LASK Linz vs Fenerbahce (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot. Time from search summaries citing NBC Sports, Soccerguidely and PSG. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
+    },
+    {
+      "category": "Football",
+      "title": "PSV Eindhoven vs Atletico Madrid (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot. Time from search summaries citing NBC Sports, Soccerguidely and PSG. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
+    },
+    {
+      "category": "Football",
+      "title": "RC Lens vs Bodo/Glimt (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot. Time from search summaries citing NBC Sports, Soccerguidely and PSG. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
+    },
+    {
+      "category": "Football",
+      "title": "VfB Stuttgart vs LOSC Lille (UEFA Champions League, Matchday 6)",
+      "start_time": "2026-12-10T01:30:00+05:30",
+      "details": "Kick-off 21:00 CET = 20:00 GMT = 01:30 IST, Thu 10 Dec 2026 (Wed 9 Dec local). Late Matchday 6 slot. Time from search summaries citing NBC Sports, Soccerguidely and PSG. Broadcast not verified.",
+      "source_url": "https://www.nbcsports.com/soccer/news/uefa-champions-league-2026-27-league-phase-schedule-scores-how-to-watch-live"
     },
     {
       "category": "UFC",
-      "title": "UFC 335: Oliveira vs. Lopes (T-Mobile Arena, Las Vegas)",
+      "title": "UFC 335: Oliveira vs. Lopes (T-Mobile Arena, Las Vegas), main card",
       "start_time": "2026-12-13T07:30:00+05:30",
-      "details": "Main card 9:00 PM ET, Sat 12 Dec 2026 = 07:30 IST, Sun 13 Dec. Prelims 7:00 PM ET (early prelims 5:00 PM ET). Main event Charles Oliveira vs Diego Lopes (BMF title); co-main Alex Pereira vs Sergei Pavlovich. Streaming on Paramount+. Start time confirmed by several secondary sources (Yahoo Sports, MMA News, Paramount+); ufc.com could not be reached to confirm directly.",
+      "details": "Main card 9:00 PM ET, Sat 12 Dec 2026 = 07:30 IST, Sun 13 Dec. Early prelims 5:00 PM ET (03:30 IST) and prelims 7:00 PM ET (05:30 IST). Main event Charles Oliveira vs Diego Lopes (BMF title). Broadcast Paramount+, with a CBS simulcast 8-10 PM ET. Start times from MMA News, CBS Sports and Paramount+ summaries (all agree on 9 PM ET main card). ufc.com could not be reached from this session to confirm directly. Tapology lists 5 PM ET, which matches the early prelims.",
       "source_url": "https://www.mmanews.com/article/ufc-335-start-time-full-card-oliveira-lopes"
     }
   ]

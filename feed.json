@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-17T06:03:00+05:30",
-  "items": []
+  "updated": "2026-12-19T06:03:00+05:30",
+  "items": [
+    {
+      "category": "Football",
+      "title": "Brentford vs Newcastle United (Premier League)",
+      "start_time": "2026-12-19T18:00:00+05:30",
+      "details": "Premier League matchweek 16, Saturday 19 December 2026, 12:30 GMT kick-off at the Gtech Community Stadium. Broadcast on TNT Sports. Time per Brentford FC's official match preview.",
+      "source_url": "https://www.brentfordfc.com/en/news/match-previews-brentford-v-newcastle-united-premier-league-19-12-2026"
+    },
+    {
+      "category": "Football",
+      "title": "AFC Bournemouth vs Coventry City (Premier League)",
+      "start_time": "2026-12-19T20:30:00+05:30",
+      "details": "Premier League matchweek 16, Saturday 19 December 2026, 15:00 UTC kick-off at the Vitality Stadium. Time per Sofascore and Onside Arena listings, which agree.",
+      "source_url": "https://www.sofascore.com/football/match/bournemouth-coventry-city/lskb"
+    }
+  ]
 }

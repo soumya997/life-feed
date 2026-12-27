@@ -1,4 +1,12 @@
 {
-  "updated": "2026-12-24T06:03:00+05:30",
-  "items": []
+  "updated": "2026-12-27T06:02:00+05:30",
+  "items": [
+    {
+      "category": "Football",
+      "title": "Coventry City v Chelsea (Premier League)",
+      "start_time": "2026-12-27T19:30:00+05:30",
+      "details": "Premier League, Coventry Building Society Arena. Kick-off 14:00 UK time (GMT). Confirmed by Chelsea FC, Sport Mole, Roundtable and Oddspedia. Some other listings show a different time or date, so check the official Premier League fixture page before relying on it.",
+      "source_url": "https://chelseafc.com/en/news/article/coventry-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch"
+    }
+  ]
 }

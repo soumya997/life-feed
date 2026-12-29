@@ -1,4 +1,19 @@
 {
-  "updated": "2026-12-28T06:02:00+05:30",
-  "items": []
+  "updated": "2026-12-29T06:03:00+05:30",
+  "items": [
+    {
+      "category": "Football",
+      "title": "Premier League: Hull City v Leeds United",
+      "start_time": "2026-12-30T01:00:00+05:30",
+      "details": "Tuesday 29 Dec 2026, 19:30 GMT (01:00 IST on 30 Dec) at KCOM Stadium. Date and kick-off confirmed by Football Web Pages, kickoff.co.uk and the Leeds United site (which lists the ground as MKM Stadium).",
+      "source_url": "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/hull-city/leeds-united/593093"
+    },
+    {
+      "category": "Football",
+      "title": "Premier League: Everton v Manchester City",
+      "start_time": "2026-12-30T01:45:00+05:30",
+      "details": "Tuesday 29 Dec 2026, 20:15 GMT (01:45 IST on 30 Dec) at Hill Dickinson Stadium. Date and kick-off confirmed by the Everton FC matchday guide and the Manchester City match preview.",
+      "source_url": "https://www.evertonfc.com/news/2026/december/28/matchday-guide-everton-v-manchester-city/"
+    }
+  ]
 }

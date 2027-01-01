@@ -1,4 +1,12 @@
 {
-  "updated": "2026-12-31T06:03:00+05:30",
-  "items": []
+  "updated": "2027-01-01T06:02:00+05:30",
+  "items": [
+    {
+      "category": "Football",
+      "title": "Premier League: Leeds United vs Everton",
+      "start_time": "2027-01-02T01:30:00+05:30",
+      "details": "Kick-off 20:00 GMT on Friday 1 January 2027 (01:30 IST on 2 January) at Elland Road. Live on Sky Sports. Fixtures are subject to change.",
+      "source_url": "https://www.newshub.co.uk/sport/2026/12/31/premier-league-new-year-fixtures-2027-kick-off-times-and-tv/"
+    }
+  ]
 }
